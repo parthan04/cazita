@@ -1,0 +1,79 @@
+{% load static %}
+ <footer>
+         <section class="footer">
+            <div class="emailbox">
+               <form id="emailForm">
+                  <div class="input-container" id="emailContainer">
+                     <!-- Mailbox SVG icon -->
+                     <svg class="input-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 2l-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z"/>
+                     </svg>
+                     <input
+                        type="email"
+                        id="emailInput"
+                        placeholder=""
+                        aria-label="Email address"
+                        required
+                        autocomplete="email"
+                     />
+                     <label for="emailInput">Email Address</label>
+                     <span class="validation-icon valid-icon" aria-hidden="true">&#10003;</span> <!-- checkmark -->
+                     <span class="validation-icon invalid-icon" aria-hidden="true">&#9888;</span> <!-- warning -->
+                  </div>
+                  <button type="submit" aria-label="Submit email">Contact</button>
+               </form>
+            </div>
+            <section class="footer-bottom">
+             <div class="footer-left">
+               <!-- logo -->
+               <h5>LOGO</h5>
+               <h6>
+                  Cazita your premier destination <br/>
+                  for luxury and modern interior<br/>
+                  design
+               </h6>
+                <div class="icons">
+                  <img src="{% static 'images/facebook.png' %}" alt="fb">
+                  <img src="{% static 'images/instagram.png' %}" alt="fb">
+                  <img src="{% static 'images/linkedin.png' %}" alt="fb">
+                  <img src="{% static 'images/social.png' %}" alt="fb">
+                </div>
+             </div>
+             <div class="footer-middle">
+                <div class="service-left">
+                  <h5 class="ser-head">Our Services</h5>
+                  <h6 class="ser-des"><a href="">Interior design</a></h6>
+                  <h6 class="ser-des"><a href="">Commercial design</a></h6>
+                   <h6 class="ser-des"><a href="">Outdoor design</a></h6>
+                   <h6 class="ser-des"><a href="">Office design</a></h6>
+                </div>
+                <div class="service-right">
+                  <h5 class="ser-head">Our Services</h5>
+                  <h6 class="ser-des"><a href="">Reviews</a> </h6>
+                  <h6 class="ser-des"><a href="">Careers</a></h6>
+                   <h6 class="ser-des"><a href="">Pricing</a></h6>
+                   <h6 class="ser-des"><a href="">Press inquires</a></h6>
+                </div>
+             </div>
+             <div class="footer-right">
+                  <h5 class="ser-head">Contact us</h5>
+                  <h6 class="ser-des">cazitadesigns@gmail.com</h6>
+                  <h6 class="ser-des">INDIA,SAUDI ARABIA</h6> 
+                  <div class="flag-icon">
+                     <img class="img" src="{% static 'images/saudiflag.png' %}" alt="">
+                     <h6>0537361455 , 0531997965</h6> 
+                  </div>
+                  <div class="flag-icon"> 
+                     <img class="img" src="{% static 'images/indianflag.png' %}" alt="">
+                        <h6>9946603544 , 8921845536</h6>   
+                  </div>     
+             </div>
+            </section>
+         </section>
+      </footer>
+   <script src="{% static 'js/aos.js' %}"></script>
+   <script src="{% static 'js/gsap.min.js' %}"></script>
+   <script src="{% static 'js/swiper-bundle.min.js' %}"></script>
+   <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>

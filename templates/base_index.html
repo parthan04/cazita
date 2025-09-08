@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   {% load static %}
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap + Libraries -->
+  <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+  <link rel="stylesheet" href="{% static 'css/bootstrap-icons.css' %}">
+  <link rel="stylesheet" href="{% static 'css/aos.css' %}">
+  <link rel="stylesheet" href="{% static 'css/swiper-bundle.min.css' %}">
+
+
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+
+   <title>Document</title>
+</head>
+<body>
+            <!--Header-->
+      <header>
+         <nav class="left">
+         <!--LOGO-->
+         <h1>logo</h1>
+         </nav>
+         <nav class="middle">
+            <ul class="menu">
+               <li class="{% if request.resolver_match.url_name == 'index' %}active{% endif %}">
+                  <a href="{% url 'web:index' %}">Home</a>
+               </li>
+               <li class="{% if request.resolver_match.url_name == 'service' %}active{% endif %}">
+                  <a href="{% url 'web:service'%}">Services</a>
+               </li>
+               <li class="{% if request.resolver_match.url_name == 'about' %}active{% endif %}">
+                  <a href="{% url 'web:about'%}">About</a>
+               </li>
+               <li class="{% if request.resolver_match.url_name == 'projects' %}active{% endif %}">
+                  <a href="{% url 'web:projects'%}">Projects</a>
+               </li>
+            </ul>
+         </nav>
+         <nav class="right">
+            <ul class="menu">
+               <li><a href="{% url 'web:index' %}">Contact</a></li>
+            </ul>
+         </nav>
+      </header> 
+      {% block content %}
+      
+      {% endblock %}
+      

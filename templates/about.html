@@ -1,0 +1,101 @@
+{% extends "base_index.html" %}
+{% load static %}
+
+  {% block content %}
+    <section class="about-us">
+        <!-- Header -->
+        <div class="header">
+            <h1>About Us</h1>
+            <p>Simple. Interactive. Effective.</p>
+        </div>
+
+        <!-- Top Layer -->
+        <div class="top-layer" id="content-area">
+            <div class="about-grid">
+                <!-- Left Side - Text Content -->
+                <div class="about-text">
+                    <h2 id="dynamic-title">Company Overview</h2>
+                    <p id="dynamic-text-1">We're a forward-thinking company that believes in the power of simplicity and innovation. Our approach combines clean design with meaningful interactions to create experiences that truly matter.</p>
+                    <p id="dynamic-text-2">Founded in 2019, we've grown from a small startup to a trusted partner for businesses worldwide. We focus on delivering solutions that are not just functional, but delightful to use.</p>
+                </div>
+
+                <!-- Right Side - Interactive Image -->
+                <div class="about-visual">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Our workspace" class="about-image" id="main-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Team Section -->
+        <div class="team-section">
+            <div class="team-header">
+                <h2>Meet Our Team</h2>
+                <p>The people who make it all possible</p>
+            </div>
+
+            <div class="team-grid">
+                <!-- Team Member 1 -->
+                <div class="team-card">
+                    <div class="member-photo">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="John Smith">
+                    </div>
+                    <div class="member-name">John Smith</div>
+                    <div class="member-role">CEO & Founder</div>
+                    <div class="member-skills">
+                        <span class="skill-tag">Leadership</span>
+                        <span class="skill-tag">Strategy</span>
+                        <span class="skill-tag">Vision</span>
+                    </div>
+                    <button class="contact-btn">Connect</button>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="team-card">
+                    <div class="member-photo">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Lisa Wang">
+                    </div>
+                    <div class="member-name">Lisa Wang</div>
+                    <div class="member-role">Design Director</div>
+                    <div class="member-skills">
+                        <span class="skill-tag">UI/UX</span>
+                        <span class="skill-tag">Branding</span>
+                        <span class="skill-tag">Creative</span>
+                    </div>
+                    <button class="contact-btn">Connect</button>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="team-card">
+                    <div class="member-photo">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Mark Johnson">
+                    </div>
+                    <div class="member-name">Mark Johnson</div>
+                    <div class="member-role">Tech Lead</div>
+                    <div class="member-skills">
+                        <span class="skill-tag">Frontend</span>
+                        <span class="skill-tag">Backend</span>
+                        <span class="skill-tag">DevOps</span>
+                    </div>
+                    <button class="contact-btn">Connect</button>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div class="team-card">
+                    <div class="member-photo">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Sarah Davis">
+                    </div>
+                    <div class="member-name">Sarah Davis</div>
+                    <div class="member-role">Business Manager</div>
+                    <div class="member-skills">
+                        <span class="skill-tag">Operations</span>
+                        <span class="skill-tag">Growth</span>
+                        <span class="skill-tag">Analytics</span>
+                    </div>
+                    <button class="contact-btn">Connect</button>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock  %}
