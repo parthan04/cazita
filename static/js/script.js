@@ -17,6 +17,38 @@ items.forEach((item, index) => {
   });
 });
 
+// For hamburger
+
+const hamburger = document.querySelector(".hamburger");
+const menu = document.querySelector(".menu");
+const menuLinks = document.querySelectorAll(".menu li a");
+
+// Toggle menu on hamburger click
+hamburger.addEventListener("click", () => {
+  menu.classList.toggle("open");
+  hamburger.classList.toggle("active");
+});
+
+// Close menu when a link is clicked
+menuLinks.forEach(link => {
+  link.addEventListener("click", () => {
+    menu.classList.remove("open");
+    hamburger.classList.remove("active");
+  });
+});
+
+// Optional: Close menu when clicking outside
+document.addEventListener("click", (e) => {
+  if (
+    menu.classList.contains("open") &&
+    !menu.contains(e.target) &&
+    !hamburger.contains(e.target)
+  ) {
+    menu.classList.remove("open");
+    hamburger.classList.remove("active");
+  }
+});
+
   /**
    * Animation on scroll function and init
    */
@@ -179,6 +211,5 @@ var swiper = new Swiper(".mySwiper", {
                 animateCounter(number, target);
             });
         }, 1000);
-
 });
 

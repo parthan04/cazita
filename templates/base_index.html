@@ -21,36 +21,45 @@
   <link rel="stylesheet" href="{% static 'css/style.css' %}">
 
 
-   <title>Document</title>
+   <title>CAZITA</title>
 </head>
 <body>
             <!--Header-->
       <header>
-         <nav class="left">
          <!--LOGO-->
          <h1>logo</h1>
-         </nav>
+
+         <!-- Sliding menus -->
          <nav class="middle">
-            <ul class="menu">
-               <li class="{% if request.resolver_match.url_name == 'index' %}active{% endif %}">
-                  <a href="{% url 'web:index' %}">Home</a>
-               </li>
-               <li class="{% if request.resolver_match.url_name == 'service' %}active{% endif %}">
-                  <a href="{% url 'web:service'%}">Services</a>
-               </li>
-               <li class="{% if request.resolver_match.url_name == 'about' %}active{% endif %}">
-                  <a href="{% url 'web:about'%}">About</a>
-               </li>
-               <li class="{% if request.resolver_match.url_name == 'projects' %}active{% endif %}">
-                  <a href="{% url 'web:projects'%}">Projects</a>
-               </li>
-            </ul>
+         <ul class="menu navmenu">
+            <li class="item {% if request.resolver_match.url_name == 'index' %}active{% endif %}">
+               <a class="link" href="{% url 'web:index' %}">Home</a>
+            </li>
+            <li class="item {% if request.resolver_match.url_name == 'service' %}active{% endif %}">
+               <a class="link" href="{% url 'web:service'%}">Services</a>
+            </li>
+            <li class="item {% if request.resolver_match.url_name == 'about' %}active{% endif %}">
+               <a class="link" href="{% url 'web:about'%}">About</a>
+            </li>
+            <li class="item {% if request.resolver_match.url_name == 'projects' %}active{% endif %}">
+               <a class="link" href="{% url 'web:projects'%}">Projects</a>
+            </li>
+            <li class="item"><a class="link" href="{% url 'web:index' %}">Contact</a></li>
+         </ul>
          </nav>
+
          <nav class="right">
-            <ul class="menu">
-               <li><a href="{% url 'web:index' %}">Contact</a></li>
-            </ul>
+         <ul class="menu navmenu">
+         </ul>
+            <!-- Hamburger button, always visible -->
+               <div class="hamburger">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+               </div>
          </nav>
+
+
       </header> 
       {% block content %}
       
